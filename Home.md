@@ -3,7 +3,7 @@ Welcome to the my-garden wiki!
 ***
 
 # What is this?
-This is a project app that I started to monitor my garden and help me take care of each plant. 
+This is a project app that I started to monitor my garden and help me take care of each plant. This project is managed using [taiga](https://tree.taiga.io/project/razchiriac-my-garden)
 
 # Pages:
 
